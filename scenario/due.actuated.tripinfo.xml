@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-08T13:37:03.704811+05:30 by Eclipse SUMO GUI 1.25.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="scenario\lust.net.xml"/>
+        <route-files value="scenario\buslines.rou.xml,scenario\DUERoutes/local.actuated.0.rou.xml,scenario\DUERoutes/local.actuated.1.rou.xml,scenario\DUERoutes/local.actuated.2.rou.xml,scenario\transit.rou.xml"/>
+        <additional-files value="scenario\vtypes.add.xml,scenario\busstops.add.xml,scenario\e1detectors.add.xml,scenario\lust.poly.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="scenario\due.actuated.summary.xml"/>
+        <tripinfo-output value="scenario\due.actuated.tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <ignore-junction-blocker value="20"/>
+        <time-to-teleport value="600"/>
+        <max-depart-delay value="600"/>
+    </processing>
+
+    <routing>
+        <routing-algorithm value="dijkstra"/>
+    </routing>
+
+    <report>
+        <verbose value="true"/>
+        <log value="scenario\due.actuated.log"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="8813"/>
+    </traci_server>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="randUni834:1" depart="5.00" departLane="--32406#3_0" departPos="47.79" departSpeed="0.00" departDelay="0.00" arrival="42.00" arrivalLane="--31212_0" arrivalPos="134.87" arrivalSpeed="0.32" duration="37.00" routeLength="415.49" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="7.40" rerouteNo="0" devices="tripinfo_randUni834:1" vType="passenger2b" speedFactor="1.01" vaporized=""/>
+</tripinfos>

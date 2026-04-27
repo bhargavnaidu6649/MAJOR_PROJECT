@@ -1,0 +1,24 @@
+***Starting server on port 8813 ***
+Loading net-file from 'scenario\lust.net.xml' ... done (1117ms).
+Loading additional-files from 'scenario\vtypes.add.xml' ... done (4ms).
+Loading additional-files from 'scenario\busstops.add.xml' ... done (17ms).
+Loading additional-files from 'scenario\e1detectors.add.xml' ... done (85ms).
+Loading additional-files from 'scenario\lust.poly.xml' ... done (596ms).
+Warning: Unsafe green phase 2 in tlLogic '-30132', program '0'. Lane '--31508#2_0' is targeted by 2 'G'-links. (use 'g' instead)
+Loading route-files incrementally from 'scenario\buslines.rou.xml'
+Loading route-files incrementally from 'scenario\DUERoutes/local.actuated.0.rou.xml'
+Loading route-files incrementally from 'scenario\DUERoutes/local.actuated.1.rou.xml'
+Loading route-files incrementally from 'scenario\DUERoutes/local.actuated.2.rou.xml'
+Loading route-files incrementally from 'scenario\transit.rou.xml'
+Loading done.
+Simulation started with time: 0.00.
+Simulation ended at time: 94.00.
+Performance:
+ Duration: 1959.98s
+ TraCI-Duration: 18.86s
+ Real time factor: 0.0479598
+ UPS: 9.925122
+Vehicles:
+ Inserted: 477 (Loaded: 60007)
+ Running: 476
+ Waiting: 27528
